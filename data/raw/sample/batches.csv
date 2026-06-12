@@ -1,0 +1,3 @@
+batch_id,product_code,product_name,retort_id,operator_id,started_at,ended_at,recipe_id,total_units
+BATCH-20260611-001,PROD-001,레토르트 카레,RETORT-01,OP-001,2026-06-11T08:00:00,2026-06-11T09:00:00,RECIPE-001,500
+BATCH-20260611-002,PROD-001,레토르트 카레,RETORT-01,OP-001,2026-06-11T09:00:00,2026-06-11T09:50:00,RECIPE-001,500

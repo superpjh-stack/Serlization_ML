@@ -1,0 +1,904 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-06-12T04:58:57.941Z",
+  "activeFeatures": [
+    "멸균-데이터-스키마",
+    "schemas",
+    "03 Sterilization ML",
+    "tests",
+    "test_schemas",
+    "validators",
+    "pipelines",
+    "test_pipelines",
+    "sample",
+    "test_models",
+    "scripts",
+    "api",
+    "test_api",
+    "test_integration"
+  ],
+  "primaryFeature": "배포",
+  "features": {
+    "배포": {
+      "phase": "completed",
+      "matchRate": 97,
+      "iterationCount": 0,
+      "startedAt": "2026-06-12T00:00:00.000Z",
+      "completedAt": "2026-06-12T00:00:00.000Z",
+      "planPath": "docs/01-plan/features/배포.plan.md",
+      "designPath": "docs/02-design/features/배포.design.md",
+      "analysisPath": "docs/03-analysis/배포.analysis.md",
+      "reportPath": "docs/04-report/배포.report.md",
+      "testsPass": 54,
+      "testsFail": 0,
+      "deliverables": [
+        "README.md",
+        ".env.example",
+        "Makefile",
+        "scripts/__init__.py",
+        "Dockerfile",
+        ".dockerignore",
+        "pyproject.toml"
+      ]
+    },
+    "코드-리뷰": {
+      "phase": "completed",
+      "matchRate": 98,
+      "iterationCount": 0,
+      "startedAt": "2026-06-12T00:00:00.000Z",
+      "completedAt": "2026-06-12T00:00:00.000Z",
+      "planPath": "docs/01-plan/features/코드-리뷰.plan.md",
+      "designPath": "docs/02-design/features/코드-리뷰.design.md",
+      "analysisPath": "docs/03-analysis/코드-리뷰.analysis.md",
+      "reportPath": "docs/04-report/코드-리뷰.report.md",
+      "testsPass": 54,
+      "testsFail": 0
+    },
+    "통합-테스트": {
+      "phase": "completed",
+      "matchRate": 96,
+      "iterationCount": 0,
+      "startedAt": "2026-06-11T21:00:00.000Z",
+      "completedAt": "2026-06-12T00:00:00.000Z",
+      "planPath": "docs/01-plan/features/통합-테스트.plan.md",
+      "designPath": "docs/02-design/features/통합-테스트.design.md",
+      "analysisPath": "docs/03-analysis/통합-테스트.analysis.md",
+      "reportPath": "docs/04-report/통합-테스트.report.md",
+      "testsPass": 54,
+      "testsFail": 0
+    },
+    "추론-API": {
+      "phase": "completed",
+      "matchRate": 98,
+      "iterationCount": 0,
+      "startedAt": "2026-06-11T16:30:00.000Z",
+      "completedAt": "2026-06-11T20:00:00.000Z",
+      "planPath": "docs/01-plan/features/추론-API.plan.md",
+      "designPath": "docs/02-design/features/추론-API.design.md",
+      "analysisPath": "docs/03-analysis/추론-API.analysis.md",
+      "reportPath": "docs/04-report/추론-API.report.md",
+      "deliverables": [
+        "src/api/__init__.py",
+        "src/api/schemas.py",
+        "src/api/app.py",
+        "tests/test_api/test_app.py"
+      ],
+      "testsPass": 49,
+      "testsFail": 0
+    },
+    "모델-평가-및-배포": {
+      "phase": "completed",
+      "matchRate": 97,
+      "iterationCount": 0,
+      "startedAt": "2026-06-11T12:00:00.000Z",
+      "completedAt": "2026-06-11T16:30:00.000Z",
+      "planPath": "docs/01-plan/features/모델-평가-및-배포.plan.md",
+      "designPath": "docs/02-design/features/모델-평가-및-배포.design.md",
+      "analysisPath": "docs/03-analysis/모델-평가-및-배포.analysis.md",
+      "reportPath": "docs/04-report/모델-평가-및-배포.report.md",
+      "deliverables": [
+        "src/models/optimizer.py",
+        "scripts/train.py",
+        "scripts/predict.py",
+        "tests/test_models/test_optimizer.py"
+      ],
+      "testsPass": 45,
+      "testsFail": 0
+    },
+    "모델-훈련": {
+      "phase": "completed",
+      "matchRate": 96,
+      "iterationCount": 0,
+      "startedAt": "2026-06-11T00:00:00.000Z",
+      "completedAt": "2026-06-11T12:00:00.000Z",
+      "planPath": "docs/01-plan/features/모델-훈련.plan.md",
+      "designPath": "docs/02-design/features/모델-훈련.design.md",
+      "analysisPath": "docs/03-analysis/모델-훈련.analysis.md",
+      "reportPath": "docs/04-report/모델-훈련.report.md",
+      "deliverables": [
+        "data/raw/sample/generate_samples.py",
+        "src/models/__init__.py",
+        "src/models/evaluator.py",
+        "src/models/trainer.py",
+        "src/models/predictor.py",
+        "tests/test_models/test_trainer.py",
+        "tests/test_models/test_evaluator.py",
+        "tests/test_models/test_predictor.py"
+      ],
+      "testsPass": 42,
+      "testsFail": 0
+    },
+    "데이터-파이프라인": {
+      "phase": "completed",
+      "matchRate": 96,
+      "iterationCount": 0,
+      "startedAt": "2026-06-11T00:00:00.000Z",
+      "completedAt": "2026-06-11T12:00:00.000Z",
+      "planPath": "docs/01-plan/features/데이터-파이프라인.plan.md",
+      "designPath": "docs/02-design/features/데이터-파이프라인.design.md",
+      "analysisPath": "docs/03-analysis/데이터-파이프라인.analysis.md",
+      "reportPath": "docs/04-report/데이터-파이프라인.report.md",
+      "deliverables": [
+        "src/pipelines/__init__.py",
+        "src/pipelines/ingestion.py",
+        "src/pipelines/feature_engineering.py",
+        "src/pipelines/label_processor.py",
+        "src/pipelines/pipeline.py",
+        "data/raw/sample/sensors_BATCH-20260611-001.csv",
+        "data/raw/sample/sensors_BATCH-20260611-002.csv",
+        "data/raw/sample/quality_results.csv",
+        "data/raw/sample/batches.csv",
+        "tests/test_pipelines/test_ingestion.py",
+        "tests/test_pipelines/test_feature_engineering.py",
+        "tests/test_pipelines/test_label_processor.py",
+        "tests/test_pipelines/test_pipeline.py"
+      ],
+      "testsPass": 32,
+      "testsFail": 0,
+      "gaps": [
+        {
+          "id": "GAP-01",
+          "title": "CSV 이중 출력 미구현",
+          "impact": "Low",
+          "resolution": "Phase 5 모델 훈련 시점에서 추가"
+        },
+        {
+          "id": "GAP-02",
+          "title": "run_pipeline 인자 구조 단순화",
+          "impact": "None",
+          "resolution": "설계 대비 개선된 구현"
+        },
+        {
+          "id": "GAP-03",
+          "title": "process_labels 인자 개선",
+          "impact": "None",
+          "resolution": "테스트 용이성 향상, 설계 개선"
+        },
+        {
+          "id": "GAP-04",
+          "title": "샘플 데이터 행 수 축소",
+          "impact": "None",
+          "resolution": "테스트 규모 최적화"
+        }
+      ]
+    },
+    "코딩-컨벤션": {
+      "phase": "completed",
+      "matchRate": 99,
+      "iterationCount": 0,
+      "startedAt": "2026-06-10T00:00:00.000Z",
+      "planPath": "docs/01-plan/features/코딩-컨벤션.plan.md",
+      "designPath": "docs/02-design/features/코딩-컨벤션.design.md",
+      "analysisPath": "docs/03-analysis/코딩-컨벤션.analysis.md",
+      "reportPath": "docs/04-report/코딩-컨벤션.report.md",
+      "deliverables": [
+        "CONVENTIONS.md",
+        "ruff.toml",
+        "src/exceptions.py",
+        "src/logging_config.py",
+        "tests/conftest.py"
+      ]
+    },
+    "멸균-데이터-스키마": {
+      "phase": "completed",
+      "matchRate": 97,
+      "iterationCount": 1,
+      "startedAt": "2026-06-10T00:00:00.000Z",
+      "planPath": "docs/01-plan/features/멸균-데이터-스키마.plan.md",
+      "designPath": "docs/02-design/features/멸균-데이터-스키마.design.md",
+      "analysisPath": "docs/03-analysis/멸균-데이터-스키마.analysis.md",
+      "testsPass": 18,
+      "testsFail": 0,
+      "gaps": []
+    },
+    "schemas": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-10T06:25:53.808Z",
+        "lastUpdated": "2026-06-12T03:07:32.419Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\src\\schemas\\sensor.py"
+    },
+    "03 Sterilization ML": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-10T06:26:47.957Z",
+        "lastUpdated": "2026-06-11T07:49:21.771Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\src\\models\\optimizer.py"
+    },
+    "tests": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-10T06:26:56.904Z",
+        "lastUpdated": "2026-06-12T02:11:53.021Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\tests\\conftest.py"
+    },
+    "test_schemas": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-10T06:27:05.645Z",
+        "lastUpdated": "2026-06-10T06:27:41.895Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\tests\\test_schemas\\test_ml_feature.py"
+    },
+    "validators": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-10T07:03:40.334Z",
+        "lastUpdated": "2026-06-12T03:07:38.612Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\src\\validators\\rules.py"
+    },
+    "pipelines": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-11T04:07:53.650Z",
+        "lastUpdated": "2026-06-11T04:14:42.153Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\src\\pipelines\\pipeline.py"
+    },
+    "test_pipelines": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-11T04:11:12.996Z",
+        "lastUpdated": "2026-06-12T03:08:20.670Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\tests\\test_pipelines\\test_feature_engineering.py"
+    },
+    "sample": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-11T06:17:23.535Z",
+        "lastUpdated": "2026-06-11T06:17:23.535Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\data\\raw\\sample\\generate_samples.py"
+    },
+    "test_models": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-11T06:19:13.388Z",
+        "lastUpdated": "2026-06-11T07:49:47.414Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\tests\\test_models\\test_optimizer.py"
+    },
+    "scripts": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-11T07:49:31.050Z",
+        "lastUpdated": "2026-06-12T04:58:57.940Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\scripts\\__init__.py"
+    },
+    "api": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-11T10:34:52.124Z",
+        "lastUpdated": "2026-06-12T03:07:17.661Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\src\\api\\app.py"
+    },
+    "test_api": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-11T10:35:15.210Z",
+        "lastUpdated": "2026-06-11T10:35:26.176Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\tests\\test_api\\test_app.py"
+    },
+    "test_integration": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-12T00:05:08.319Z",
+        "lastUpdated": "2026-06-12T03:08:14.848Z"
+      },
+      "lastFile": "C:\\Users\\amore\\Desktop\\26년 AP Claude Play Ground\\03 Sterilization ML\\tests\\test_integration\\test_e2e_fullstack.py"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": [
+      {
+        "phase": 1,
+        "startedAt": "2026-06-10T00:00:00.000Z",
+        "status": "in_progress"
+      }
+    ]
+  },
+  "session": {
+    "startedAt": "2026-06-10T00:00:00.000Z",
+    "onboardingCompleted": true,
+    "lastActivity": "2026-06-12T04:58:57.941Z"
+  },
+  "history": [
+    {
+      "event": "plan_created",
+      "feature": "멸균-데이터-스키마",
+      "at": "2026-06-10T00:00:00.000Z"
+    },
+    {
+      "event": "design_created",
+      "feature": "멸균-데이터-스키마",
+      "at": "2026-06-10T00:00:00.000Z"
+    },
+    {
+      "timestamp": "2026-06-10T06:25:53.808Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:26:07.047Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:26:18.671Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:26:23.870Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:26:28.870Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:26:35.517Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:26:47.957Z",
+      "feature": "03 Sterilization ML",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:26:56.905Z",
+      "feature": "tests",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:27:05.645Z",
+      "feature": "test_schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:27:21.503Z",
+      "feature": "test_schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:27:25.647Z",
+      "feature": "test_schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:27:33.606Z",
+      "feature": "test_schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:27:41.895Z",
+      "feature": "test_schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T06:59:39.703Z",
+      "feature": "멸균-데이터-스키마",
+      "phase": "act",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T07:03:40.334Z",
+      "feature": "validators",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T07:03:46.036Z",
+      "feature": "validators",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T07:03:55.592Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T07:04:23.229Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T07:04:28.566Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T07:04:50.349Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-10T07:05:56.348Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T01:36:46.850Z",
+      "feature": "03 Sterilization ML",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T01:37:01.699Z",
+      "feature": "03 Sterilization ML",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T01:37:11.488Z",
+      "feature": "tests",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:07:53.651Z",
+      "feature": "pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:08:03.661Z",
+      "feature": "pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:08:14.536Z",
+      "feature": "pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:10:50.205Z",
+      "feature": "pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:11:02.241Z",
+      "feature": "pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:11:12.996Z",
+      "feature": "test_pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:11:23.033Z",
+      "feature": "test_pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:11:31.798Z",
+      "feature": "test_pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:11:49.086Z",
+      "feature": "test_pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:11:54.074Z",
+      "feature": "test_pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:14:24.985Z",
+      "feature": "pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:14:33.885Z",
+      "feature": "pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T04:14:42.153Z",
+      "feature": "pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T06:17:23.535Z",
+      "feature": "sample",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T06:17:27.361Z",
+      "feature": "03 Sterilization ML",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T06:17:53.055Z",
+      "feature": "03 Sterilization ML",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T06:17:58.441Z",
+      "feature": "03 Sterilization ML",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T06:18:03.558Z",
+      "feature": "03 Sterilization ML",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T06:19:03.673Z",
+      "feature": "03 Sterilization ML",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T06:19:13.388Z",
+      "feature": "test_models",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T06:19:22.957Z",
+      "feature": "test_models",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T06:19:41.525Z",
+      "feature": "test_models",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T06:19:54.185Z",
+      "feature": "test_models",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T07:49:21.771Z",
+      "feature": "03 Sterilization ML",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T07:49:31.050Z",
+      "feature": "scripts",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T07:49:37.986Z",
+      "feature": "scripts",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T07:49:47.414Z",
+      "feature": "test_models",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T10:34:52.124Z",
+      "feature": "api",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T10:34:59.142Z",
+      "feature": "api",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T10:35:09.260Z",
+      "feature": "api",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T10:35:15.210Z",
+      "feature": "test_api",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-11T10:35:26.176Z",
+      "feature": "test_api",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T00:05:08.319Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T00:07:15.287Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T00:08:31.757Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T00:08:36.357Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T00:08:37.712Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T00:08:50.557Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T01:31:40.817Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T01:32:41.793Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T01:32:55.314Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T01:33:10.997Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T02:11:53.021Z",
+      "feature": "tests",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T02:12:01.713Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T02:12:26.462Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T02:17:00.410Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T02:17:17.257Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T02:34:14.698Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T02:34:30.846Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T03:07:00.556Z",
+      "feature": "api",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T03:07:11.573Z",
+      "feature": "api",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T03:07:17.661Z",
+      "feature": "api",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T03:07:32.419Z",
+      "feature": "schemas",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T03:07:38.612Z",
+      "feature": "validators",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T03:08:01.765Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T03:08:14.849Z",
+      "feature": "test_integration",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T03:08:20.670Z",
+      "feature": "test_pipelines",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-12T04:58:57.941Z",
+      "feature": "scripts",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}

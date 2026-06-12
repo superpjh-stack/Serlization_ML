@@ -1,0 +1,15 @@
+{
+  "sessionCount": 9,
+  "lastSession": {
+    "startedAt": "2026-06-12T04:48:12.128Z",
+    "platform": "claude",
+    "level": "Starter"
+  },
+  "currentFeature": "멸균-데이터-스키마",
+  "phase": "plan",
+  "projectContext": {
+    "name": "레토르트 멸균 최적화 ML",
+    "company": "두손푸드 / AmorePacific",
+    "domain": "식품 제조 스마트팩토리"
+  }
+}
